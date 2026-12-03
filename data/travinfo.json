@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-01T22:36:53.874Z",
+ "opdateret": "2026-12-03T03:47:33.045Z",
  "traener": {
   "foedt": 1950,
   "hjemmebane": "Charlottenlund Trav",
@@ -4428,14 +4428,6 @@
    "loeb": 5,
    "hestId": 650853,
    "hest": "King Darling",
-   "kusk": "Patrick Larsen"
-  },
-  {
-   "dato": "2026-12-06",
-   "bane": "Ch",
-   "loeb": 91,
-   "hestId": 657131,
-   "hest": "Magic Bird",
    "kusk": "Patrick Larsen"
   }
  ]
