@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-05T13:17:46.479Z",
+ "opdateret": "2026-12-06T13:27:43.364Z",
  "traener": {
   "foedt": 1950,
   "hjemmebane": "Charlottenlund Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 244,
-   "sejre": 50,
+   "starter": 250,
+   "sejre": 51,
    "toer": 32,
-   "treer": 25,
+   "treer": 27,
    "procent": 20,
-   "praemier": 2439169
+   "praemier": 2459169
   },
   {
    "aar": 2025,
@@ -103,12 +103,12 @@
  "kusk": [
   {
    "aar": 2026,
-   "starter": 275,
-   "sejre": 43,
+   "starter": 283,
+   "sejre": 44,
    "toer": 29,
-   "treer": 30,
+   "treer": 32,
    "procent": 16,
-   "praemier": 1885983
+   "praemier": 1908483
   },
   {
    "aar": 2025,
@@ -291,7 +291,7 @@
    "foedt": "2022-05-19",
    "far": "Brillantissime (FR)",
    "mor": "Udora Jet (IT)",
-   "starter": 9,
+   "starter": 10,
    "placeringer": "3-2-1",
    "praemier": 44500,
    "rekord": "20,8m *14,2ak 15,5am"
@@ -304,9 +304,9 @@
    "foedt": "2019-04-27",
    "far": "Maharajah (SE)",
    "mor": "Hertiginnan C D (SE)",
-   "starter": 45,
+   "starter": 46,
    "placeringer": "11-8-4",
-   "praemier": 1078580,
+   "praemier": 1081580,
    "rekord": "13,1m 11,0ak 12,3am"
   },
   {
@@ -343,9 +343,9 @@
    "foedt": "2021-04-17",
    "far": "Trixton (US)",
    "mor": "Fashion Brodda (SE)",
-   "starter": 28,
-   "placeringer": "10-6-1",
-   "praemier": 190986,
+   "starter": 29,
+   "placeringer": "10-6-2",
+   "praemier": 194486,
    "rekord": "*14,6m 15,4l *14,3ak 13,6am 16,6al"
   },
   {
@@ -356,7 +356,7 @@
    "foedt": "2021-03-27",
    "far": "Follow You F (FR)",
    "mor": "Fly Fly Darling (FR)",
-   "starter": 39,
+   "starter": 40,
    "placeringer": "8-4-4",
    "praemier": 139104,
    "rekord": "18,1l 14,9ak 14,2am 16,9al"
@@ -395,9 +395,9 @@
    "foedt": "2022-04-04",
    "far": "Credit Winner (US)",
    "mor": "Covini",
-   "starter": 24,
-   "placeringer": "6-4-1",
-   "praemier": 714138,
+   "starter": 25,
+   "placeringer": "7-4-1",
+   "praemier": 724138,
    "rekord": "15,1m 15,7ak 14,0am"
   },
   {
@@ -460,9 +460,9 @@
    "foedt": "2023-04-13",
    "far": "Mosaique Face (SE)",
    "mor": "Dominiquetrans R (NL)",
-   "starter": 8,
-   "placeringer": "2-0-1",
-   "praemier": 37000,
+   "starter": 9,
+   "placeringer": "2-0-2",
+   "praemier": 40500,
    "rekord": "*18,7k 18,8m *18,2ak 14,1am"
   },
   {
@@ -792,6 +792,78 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838573-650853",
+   "dato": "2026-12-06",
+   "bane": "Ch",
+   "loeb": 5,
+   "hestId": 650853,
+   "hest": "King Darling",
+   "placering": "d",
+   "tid": "ga",
+   "distance": 2000,
+   "praemie": 0
+  },
+  {
+   "id": "838580-660306",
+   "dato": "2026-12-06",
+   "bane": "Ch",
+   "loeb": 3,
+   "hestId": 660306,
+   "hest": "Dutchess Sun (NO)",
+   "placering": "5",
+   "tid": "14,2a",
+   "distance": 2000,
+   "praemie": 3000
+  },
+  {
+   "id": "838567-656574",
+   "dato": "2026-12-06",
+   "bane": "Ch",
+   "loeb": 2,
+   "hestId": 656574,
+   "hest": "Mason",
+   "placering": "3",
+   "tid": "16,4a",
+   "distance": 2000,
+   "praemie": 3500
+  },
+  {
+   "id": "838570-655674",
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 6,
+   "hestId": 655674,
+   "hest": "Charlie Munger (SE)",
+   "placering": "0",
+   "tid": "18,8ag",
+   "distance": 1800,
+   "praemie": 0
+  },
+  {
+   "id": "838578-653150",
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 5,
+   "hestId": 653150,
+   "hest": "Lets Go Ostedantik",
+   "placering": "1",
+   "tid": "16,2a",
+   "distance": 1800,
+   "praemie": 10000
+  },
+  {
+   "id": "838572-651251",
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 3,
+   "hestId": 651251,
+   "hest": "Keep The Money",
+   "placering": "3",
+   "tid": "15,8a",
+   "distance": 1800,
+   "praemie": 3500
+  },
   {
    "id": "838445-650853",
    "dato": "2026-11-27",
@@ -4381,54 +4453,5 @@
    "praemie": 1000
   }
  ],
- "kommende": [
-  {
-   "dato": "2026-12-05",
-   "bane": "År",
-   "loeb": 3,
-   "hestId": 651251,
-   "hest": "Keep The Money",
-   "kusk": "Patrick Larsen"
-  },
-  {
-   "dato": "2026-12-05",
-   "bane": "År",
-   "loeb": 5,
-   "hestId": 653150,
-   "hest": "Lets Go Ostedantik",
-   "kusk": "Patrick Larsen"
-  },
-  {
-   "dato": "2026-12-05",
-   "bane": "År",
-   "loeb": 6,
-   "hestId": 655674,
-   "hest": "Charlie Munger (SE)",
-   "kusk": "Patrick Larsen"
-  },
-  {
-   "dato": "2026-12-06",
-   "bane": "Ch",
-   "loeb": 2,
-   "hestId": 656574,
-   "hest": "Mason",
-   "kusk": "Patrick Larsen"
-  },
-  {
-   "dato": "2026-12-06",
-   "bane": "Ch",
-   "loeb": 3,
-   "hestId": 660306,
-   "hest": "Dutchess Sun (NO)",
-   "kusk": "Patrick Larsen"
-  },
-  {
-   "dato": "2026-12-06",
-   "bane": "Ch",
-   "loeb": 5,
-   "hestId": 650853,
-   "hest": "King Darling",
-   "kusk": "Patrick Larsen"
-  }
- ]
+ "kommende": []
 }
