@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-07T15:15:43.814Z",
+ "opdateret": "2026-12-08T15:28:46.913Z",
  "traener": {
   "foedt": 1950,
   "hjemmebane": "Charlottenlund Trav",
@@ -4453,5 +4453,14 @@
    "praemie": 1000
   }
  ],
- "kommende": []
+ "kommende": [
+  {
+   "dato": "2026-12-10",
+   "bane": "Åb",
+   "loeb": 1,
+   "hestId": 658940,
+   "hest": "Nabucco",
+   "kusk": "Patrick Larsen"
+  }
+ ]
 }
