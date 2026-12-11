@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-10T19:39:31.322Z",
+ "opdateret": "2026-12-11T20:49:52.117Z",
  "traener": {
   "foedt": 1950,
   "hjemmebane": "Charlottenlund Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 250,
-   "sejre": 51,
+   "starter": 251,
+   "sejre": 52,
    "toer": 32,
    "treer": 27,
-   "procent": 20,
-   "praemier": 2459169
+   "procent": 21,
+   "praemier": 2493388
   },
   {
    "aar": 2025,
@@ -103,12 +103,12 @@
  "kusk": [
   {
    "aar": 2026,
-   "starter": 284,
-   "sejre": 45,
+   "starter": 288,
+   "sejre": 46,
    "toer": 29,
-   "treer": 32,
+   "treer": 33,
    "procent": 16,
-   "praemier": 1918483
+   "praemier": 1957952
   },
   {
    "aar": 2025,
@@ -181,6 +181,16 @@
   }
  ],
  "kuskStorloeb": [
+  {
+   "id": 838630,
+   "navn": "Løb 1",
+   "dato": "2026-12-10",
+   "bane": "Åb",
+   "hest": "Nabucco",
+   "tid": "14,8a",
+   "distance": 2140,
+   "praemie": 34219
+  },
   {
    "id": 838154,
    "navn": "Opdrætningsløb Consolation 2026",
@@ -551,10 +561,10 @@
    "foedt": "2024-04-03",
    "far": "Bird Parker (FR)",
    "mor": "Ecomoy (CA)",
-   "starter": 4,
-   "placeringer": "1-1-1",
-   "praemier": 95844,
-   "rekord": "19,5m 16,0ak 17,4am"
+   "starter": 5,
+   "placeringer": "2-1-1",
+   "praemier": 130063,
+   "rekord": "19,5m 16,0ak *14,8am"
   },
   {
    "id": 658797,
@@ -792,6 +802,18 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838630-658940",
+   "dato": "2026-12-10",
+   "bane": "Åb",
+   "loeb": 1,
+   "hestId": 658940,
+   "hest": "Nabucco",
+   "placering": "1",
+   "tid": "14,8a",
+   "distance": 2140,
+   "praemie": 34219
+  },
   {
    "id": "838573-650853",
    "dato": "2026-12-06",
@@ -4453,14 +4475,5 @@
    "praemie": 1000
   }
  ],
- "kommende": [
-  {
-   "dato": "2026-12-10",
-   "bane": "Åb",
-   "loeb": 1,
-   "hestId": 658940,
-   "hest": "Nabucco",
-   "kusk": "Patrick Larsen"
-  }
- ]
+ "kommende": []
 }
