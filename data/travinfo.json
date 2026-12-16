@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-14T20:49:33.963Z",
+ "opdateret": "2026-12-16T00:20:39.262Z",
  "traener": {
   "foedt": 1950,
   "hjemmebane": "Charlottenlund Trav",
@@ -773,19 +773,6 @@
    "placeringer": "0-0-0",
    "praemier": 0,
    "rekord": ""
-  },
-  {
-   "id": 661626,
-   "navn": "Son of Crys (US)",
-   "alder": 3,
-   "koen": "Hingst",
-   "foedt": "2023-04-24",
-   "far": "Greenshoe (US)",
-   "mor": "Crys Dream (CA)",
-   "starter": 10,
-   "placeringer": "2-2-2",
-   "praemier": 36339,
-   "rekord": "14,9ak 14,3am 19,7aak"
   },
   {
    "id": 660443,
@@ -4475,5 +4462,30 @@
    "praemie": 1000
   }
  ],
- "kommende": []
+ "kommende": [
+  {
+   "dato": "2026-12-20",
+   "bane": "Ch",
+   "loeb": 2,
+   "hestId": 654582,
+   "hest": "Lemmy",
+   "kusk": "Patrick Larsen"
+  },
+  {
+   "dato": "2026-12-20",
+   "bane": "Ch",
+   "loeb": 4,
+   "hestId": 656574,
+   "hest": "Mason",
+   "kusk": "Patrick Larsen"
+  },
+  {
+   "dato": "2026-12-20",
+   "bane": "Ch",
+   "loeb": 5,
+   "hestId": 656378,
+   "hest": "Madison Tårs",
+   "kusk": "Patrick Larsen"
+  }
+ ]
 }
