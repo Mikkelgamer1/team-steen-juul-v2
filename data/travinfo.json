@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-18T10:31:54.742Z",
+ "opdateret": "2026-12-19T10:00:29.413Z",
  "traener": {
   "foedt": 1950,
   "hjemmebane": "Charlottenlund Trav",
@@ -539,19 +539,6 @@
    "placeringer": "5-7-1",
    "praemier": 739880,
    "rekord": "17,3k 16,2ak *13,2am"
-  },
-  {
-   "id": 656907,
-   "navn": "Moon Landing",
-   "alder": 3,
-   "koen": "Hoppe",
-   "foedt": "2023-04-14",
-   "far": "Tactical Landing (US)",
-   "mor": "Jessica De Source (BE)",
-   "starter": 11,
-   "placeringer": "2-2-1",
-   "praemier": 38500,
-   "rekord": "*16,9m 17,3ak 14,6am"
   },
   {
    "id": 658940,
