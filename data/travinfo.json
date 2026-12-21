@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-20T10:06:48.062Z",
+ "opdateret": "2026-12-21T11:46:36.136Z",
  "traener": {
   "foedt": 1950,
   "hjemmebane": "Charlottenlund Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 251,
-   "sejre": 52,
-   "toer": 32,
+   "starter": 254,
+   "sejre": 53,
+   "toer": 33,
    "treer": 27,
    "procent": 21,
-   "praemier": 2493388
+   "praemier": 2508388
   },
   {
    "aar": 2025,
@@ -103,12 +103,12 @@
  "kusk": [
   {
    "aar": 2026,
-   "starter": 288,
-   "sejre": 46,
-   "toer": 29,
+   "starter": 294,
+   "sejre": 48,
+   "toer": 30,
    "treer": 33,
    "procent": 16,
-   "praemier": 1957952
+   "praemier": 2061717
   },
   {
    "aar": 2025,
@@ -181,6 +181,16 @@
   }
  ],
  "kuskStorloeb": [
+  {
+   "id": 838665,
+   "navn": "Løb 5",
+   "dato": "2026-12-19",
+   "bane": "Hd",
+   "hest": "Passarella Boko (SE)",
+   "tid": "13,1a",
+   "distance": 2140,
+   "praemie": 85548
+  },
   {
    "id": 838630,
    "navn": "Løb 1",
@@ -392,10 +402,10 @@
    "foedt": "2022-05-16",
    "far": "Traders (IT)",
    "mor": "Elvira M",
-   "starter": 26,
-   "placeringer": "4-8-2",
-   "praemier": 150911,
-   "rekord": "15,2m 19,4ak *13,5am 14,4al"
+   "starter": 27,
+   "placeringer": "5-8-2",
+   "praemier": 160911,
+   "rekord": "15,2m *14,3ak *13,5am 14,4al"
   },
   {
    "id": 653150,
@@ -431,7 +441,7 @@
    "foedt": "2023-05-02",
    "far": "Calgary Games (SE)",
    "mor": "Confusion Tårs",
-   "starter": 3,
+   "starter": 4,
    "placeringer": "1-0-0",
    "praemier": 8000,
    "rekord": "*18,2m 17,1am"
@@ -470,9 +480,9 @@
    "foedt": "2023-04-13",
    "far": "Mosaique Face (SE)",
    "mor": "Dominiquetrans R (NL)",
-   "starter": 9,
-   "placeringer": "2-0-2",
-   "praemier": 40500,
+   "starter": 10,
+   "placeringer": "2-1-2",
+   "praemier": 45500,
    "rekord": "*18,7k 18,8m *18,2ak 14,1am"
   },
   {
@@ -776,6 +786,42 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838701-656378",
+   "dato": "2026-12-20",
+   "bane": "Ch",
+   "loeb": 5,
+   "hestId": 656378,
+   "hest": "Madison Tårs",
+   "placering": "d",
+   "tid": "ga",
+   "distance": 2000,
+   "praemie": 0
+  },
+  {
+   "id": "838703-656574",
+   "dato": "2026-12-20",
+   "bane": "Ch",
+   "loeb": 4,
+   "hestId": 656574,
+   "hest": "Mason",
+   "placering": "2",
+   "tid": "17,0a",
+   "distance": 2000,
+   "praemie": 5000
+  },
+  {
+   "id": "838705-654582",
+   "dato": "2026-12-20",
+   "bane": "Ch",
+   "loeb": 2,
+   "hestId": 654582,
+   "hest": "Lemmy",
+   "placering": "1",
+   "tid": "14,3a",
+   "distance": 1600,
+   "praemie": 10000
+  },
   {
    "id": "838630-658940",
    "dato": "2026-12-10",
@@ -4449,30 +4495,5 @@
    "praemie": 1000
   }
  ],
- "kommende": [
-  {
-   "dato": "2026-12-20",
-   "bane": "Ch",
-   "loeb": 2,
-   "hestId": 654582,
-   "hest": "Lemmy",
-   "kusk": "Patrick Larsen"
-  },
-  {
-   "dato": "2026-12-20",
-   "bane": "Ch",
-   "loeb": 4,
-   "hestId": 656574,
-   "hest": "Mason",
-   "kusk": "Patrick Larsen"
-  },
-  {
-   "dato": "2026-12-20",
-   "bane": "Ch",
-   "loeb": 5,
-   "hestId": 656378,
-   "hest": "Madison Tårs",
-   "kusk": "Patrick Larsen"
-  }
- ]
+ "kommende": []
 }
