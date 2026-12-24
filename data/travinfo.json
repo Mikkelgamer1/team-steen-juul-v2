@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-23T11:27:27.459Z",
+ "opdateret": "2026-12-24T11:27:18.202Z",
  "traener": {
   "foedt": 1950,
   "hjemmebane": "Charlottenlund Trav",
@@ -103,12 +103,12 @@
  "kusk": [
   {
    "aar": 2026,
-   "starter": 294,
+   "starter": 296,
    "sejre": 48,
    "toer": 30,
    "treer": 33,
    "procent": 16,
-   "praemier": 2061717
+   "praemier": 2064217
   },
   {
    "aar": 2025,
@@ -1123,18 +1123,6 @@
    "praemie": 2500
   },
   {
-   "id": "837954-653959",
-   "dato": "2026-10-23",
-   "bane": "Od",
-   "loeb": 6,
-   "hestId": 653959,
-   "hest": "Lucky Mom",
-   "placering": "0",
-   "tid": "14,6ag",
-   "distance": 2140,
-   "praemie": 0
-  },
-  {
    "id": "837954-654349",
    "dato": "2026-10-23",
    "bane": "Od",
@@ -1145,6 +1133,18 @@
    "tid": "13,6ag",
    "distance": 2140,
    "praemie": 30000
+  },
+  {
+   "id": "837954-653959",
+   "dato": "2026-10-23",
+   "bane": "Od",
+   "loeb": 6,
+   "hestId": 653959,
+   "hest": "Lucky Mom",
+   "placering": "0",
+   "tid": "14,6ag",
+   "distance": 2140,
+   "praemie": 0
   },
   {
    "id": "837956-653790",
@@ -1315,18 +1315,6 @@
    "praemie": 3500
   },
   {
-   "id": "837751-656721",
-   "dato": "2026-10-11",
-   "bane": "Ch",
-   "loeb": 3,
-   "hestId": 656721,
-   "hest": "Monkey Osted Antik",
-   "placering": "3",
-   "tid": "14,7a",
-   "distance": 2000,
-   "praemie": 9000
-  },
-  {
    "id": "837751-656819",
    "dato": "2026-10-11",
    "bane": "Ch",
@@ -1337,6 +1325,18 @@
    "tid": "15,4a",
    "distance": 2000,
    "praemie": 0
+  },
+  {
+   "id": "837751-656721",
+   "dato": "2026-10-11",
+   "bane": "Ch",
+   "loeb": 3,
+   "hestId": 656721,
+   "hest": "Monkey Osted Antik",
+   "placering": "3",
+   "tid": "14,7a",
+   "distance": 2000,
+   "praemie": 9000
   },
   {
    "id": "837639-656666",
@@ -1351,18 +1351,6 @@
    "praemie": 1027
   },
   {
-   "id": "837611-658940",
-   "dato": "2026-10-03",
-   "bane": "År",
-   "loeb": 6,
-   "hestId": 658940,
-   "hest": "Nabucco",
-   "placering": "2",
-   "tid": "16,9a",
-   "distance": 1800,
-   "praemie": 60000
-  },
-  {
    "id": "837611-659013",
    "dato": "2026-10-03",
    "bane": "År",
@@ -1373,6 +1361,18 @@
    "tid": "16,6a",
    "distance": 1800,
    "praemie": 150000
+  },
+  {
+   "id": "837611-658940",
+   "dato": "2026-10-03",
+   "bane": "År",
+   "loeb": 6,
+   "hestId": 658940,
+   "hest": "Nabucco",
+   "placering": "2",
+   "tid": "16,9a",
+   "distance": 1800,
+   "praemie": 60000
   },
   {
    "id": "837604-656763",
@@ -1447,18 +1447,6 @@
    "praemie": 2000
   },
   {
-   "id": "837436-656378",
-   "dato": "2026-09-25",
-   "bane": "Od",
-   "loeb": 1,
-   "hestId": 656378,
-   "hest": "Madison Tårs",
-   "placering": "5",
-   "tid": "17,1ag",
-   "distance": 2140,
-   "praemie": 2000
-  },
-  {
    "id": "837436-656763",
    "dato": "2026-09-25",
    "bane": "Od",
@@ -1469,6 +1457,18 @@
    "tid": "17,0a",
    "distance": 2140,
    "praemie": 3500
+  },
+  {
+   "id": "837436-656378",
+   "dato": "2026-09-25",
+   "bane": "Od",
+   "loeb": 1,
+   "hestId": 656378,
+   "hest": "Madison Tårs",
+   "placering": "5",
+   "tid": "17,1ag",
+   "distance": 2140,
+   "praemie": 2000
   },
   {
    "id": "837406-652856",
@@ -1543,18 +1543,6 @@
    "praemie": 3750
   },
   {
-   "id": "837318-654582",
-   "dato": "2026-09-19",
-   "bane": "Ål",
-   "loeb": 7,
-   "hestId": 654582,
-   "hest": "Lemmy",
-   "placering": "d",
-   "tid": "ga",
-   "distance": 2140,
-   "praemie": 0
-  },
-  {
    "id": "837318-654349",
    "dato": "2026-09-19",
    "bane": "Ål",
@@ -1565,6 +1553,18 @@
    "tid": "13,4a",
    "distance": 2140,
    "praemie": 50000
+  },
+  {
+   "id": "837318-654582",
+   "dato": "2026-09-19",
+   "bane": "Ål",
+   "loeb": 7,
+   "hestId": 654582,
+   "hest": "Lemmy",
+   "placering": "d",
+   "tid": "ga",
+   "distance": 2140,
+   "praemie": 0
   },
   {
    "id": "837317-660306",
@@ -1603,18 +1603,6 @@
    "praemie": 3750
   },
   {
-   "id": "837338-653150",
-   "dato": "2026-09-18",
-   "bane": "Ål",
-   "loeb": 6,
-   "hestId": 653150,
-   "hest": "Lets Go Ostedantik",
-   "placering": "5",
-   "tid": "15,4a",
-   "distance": 2140,
-   "praemie": 6500
-  },
-  {
    "id": "837338-653790",
    "dato": "2026-09-18",
    "bane": "Ål",
@@ -1625,6 +1613,18 @@
    "tid": "ga",
    "distance": 2140,
    "praemie": 0
+  },
+  {
+   "id": "837338-653150",
+   "dato": "2026-09-18",
+   "bane": "Ål",
+   "loeb": 6,
+   "hestId": 653150,
+   "hest": "Lets Go Ostedantik",
+   "placering": "5",
+   "tid": "15,4a",
+   "distance": 2140,
+   "praemie": 6500
   },
   {
    "id": "837250-658940",
@@ -1651,18 +1651,6 @@
    "praemie": 0
   },
   {
-   "id": "837175-652856",
-   "dato": "2026-09-09",
-   "bane": "Ch",
-   "loeb": 4,
-   "hestId": 652856,
-   "hest": "K O Donna",
-   "placering": "5",
-   "tid": "16,5ag",
-   "distance": 2000,
-   "praemie": 2000
-  },
-  {
    "id": "837175-650853",
    "dato": "2026-09-09",
    "bane": "Ch",
@@ -1673,6 +1661,18 @@
    "tid": "16,1ag",
    "distance": 2000,
    "praemie": 2500
+  },
+  {
+   "id": "837175-652856",
+   "dato": "2026-09-09",
+   "bane": "Ch",
+   "loeb": 4,
+   "hestId": 652856,
+   "hest": "K O Donna",
+   "placering": "5",
+   "tid": "16,5ag",
+   "distance": 2000,
+   "praemie": 2000
   },
   {
    "id": "837176-656666",
@@ -2143,18 +2143,6 @@
    "praemie": 2000
   },
   {
-   "id": "836436-656907",
-   "dato": "2026-07-31",
-   "bane": "År",
-   "loeb": 5,
-   "hestId": 656907,
-   "hest": "Moon Landing",
-   "placering": "0",
-   "tid": "17,3a",
-   "distance": 1800,
-   "praemie": 0
-  },
-  {
    "id": "836436-656701",
    "dato": "2026-07-31",
    "bane": "År",
@@ -2165,6 +2153,18 @@
    "tid": "16,4a",
    "distance": 1800,
    "praemie": 15000
+  },
+  {
+   "id": "836436-656907",
+   "dato": "2026-07-31",
+   "bane": "År",
+   "loeb": 5,
+   "hestId": 656907,
+   "hest": "Moon Landing",
+   "placering": "0",
+   "tid": "17,3a",
+   "distance": 1800,
+   "praemie": 0
   },
   {
    "id": "836436-656819",
@@ -2311,18 +2311,6 @@
    "praemie": 5000
   },
   {
-   "id": "836238-653790",
-   "dato": "2026-07-22",
-   "bane": "Ch",
-   "loeb": 2,
-   "hestId": 653790,
-   "hest": "Love Caviar",
-   "placering": "4",
-   "tid": "14,8a",
-   "distance": 2000,
-   "praemie": 2500
-  },
-  {
    "id": "836238-657005",
    "dato": "2026-07-22",
    "bane": "Ch",
@@ -2333,6 +2321,18 @@
    "tid": "14,9a",
    "distance": 2000,
    "praemie": 2000
+  },
+  {
+   "id": "836238-653790",
+   "dato": "2026-07-22",
+   "bane": "Ch",
+   "loeb": 2,
+   "hestId": 653790,
+   "hest": "Love Caviar",
+   "placering": "4",
+   "tid": "14,8a",
+   "distance": 2000,
+   "praemie": 2500
   },
   {
    "id": "836212-657069",
@@ -2503,18 +2503,6 @@
    "praemie": 2000
   },
   {
-   "id": "835802-651983",
-   "dato": "2026-07-05",
-   "bane": "Ch",
-   "loeb": 2,
-   "hestId": 651983,
-   "hest": "Kentucky S H",
-   "placering": "0",
-   "tid": "18,1ag",
-   "distance": 2000,
-   "praemie": 0
-  },
-  {
    "id": "835802-654582",
    "dato": "2026-07-05",
    "bane": "Ch",
@@ -2523,6 +2511,18 @@
    "hest": "Lemmy",
    "placering": "0",
    "tid": "15,7ag",
+   "distance": 2000,
+   "praemie": 0
+  },
+  {
+   "id": "835802-651983",
+   "dato": "2026-07-05",
+   "bane": "Ch",
+   "loeb": 2,
+   "hestId": 651983,
+   "hest": "Kentucky S H",
+   "placering": "0",
+   "tid": "18,1ag",
    "distance": 2000,
    "praemie": 0
   },
@@ -2611,18 +2611,6 @@
    "praemie": 1711
   },
   {
-   "id": "835619-656907",
-   "dato": "2026-06-24",
-   "bane": "Sk",
-   "loeb": 2,
-   "hestId": 656907,
-   "hest": "Moon Landing",
-   "placering": "0",
-   "tid": "opgag",
-   "distance": 2060,
-   "praemie": 0
-  },
-  {
    "id": "835619-656701",
    "dato": "2026-06-24",
    "bane": "Sk",
@@ -2633,6 +2621,18 @@
    "tid": "15,2a",
    "distance": 2060,
    "praemie": 8750
+  },
+  {
+   "id": "835619-656907",
+   "dato": "2026-06-24",
+   "bane": "Sk",
+   "loeb": 2,
+   "hestId": 656907,
+   "hest": "Moon Landing",
+   "placering": "0",
+   "tid": "opgag",
+   "distance": 2060,
+   "praemie": 0
   },
   {
    "id": "835581-650853",
@@ -2647,18 +2647,6 @@
    "praemie": 25000
   },
   {
-   "id": "835567-654582",
-   "dato": "2026-06-20",
-   "bane": "År",
-   "loeb": 9,
-   "hestId": 654582,
-   "hest": "Lemmy",
-   "placering": "6",
-   "tid": "15,0a",
-   "distance": 2360,
-   "praemie": 18000
-  },
-  {
    "id": "835567-654349",
    "dato": "2026-06-20",
    "bane": "År",
@@ -2669,6 +2657,18 @@
    "tid": "14,6a",
    "distance": 2360,
    "praemie": 37000
+  },
+  {
+   "id": "835567-654582",
+   "dato": "2026-06-20",
+   "bane": "År",
+   "loeb": 9,
+   "hestId": 654582,
+   "hest": "Lemmy",
+   "placering": "6",
+   "tid": "15,0a",
+   "distance": 2360,
+   "praemie": 18000
   },
   {
    "id": "835583-651251",
@@ -2971,18 +2971,6 @@
    "praemie": 10000
   },
   {
-   "id": "835096-655743",
-   "dato": "2026-05-25",
-   "bane": "Ch",
-   "loeb": 5,
-   "hestId": 655743,
-   "hest": "Mississauga",
-   "placering": "0",
-   "tid": "18,4",
-   "distance": 2000,
-   "praemie": 0
-  },
-  {
    "id": "835096-657011",
    "dato": "2026-05-25",
    "bane": "Ch",
@@ -2993,6 +2981,18 @@
    "tid": "17,9",
    "distance": 2000,
    "praemie": 5000
+  },
+  {
+   "id": "835096-655743",
+   "dato": "2026-05-25",
+   "bane": "Ch",
+   "loeb": 5,
+   "hestId": 655743,
+   "hest": "Mississauga",
+   "placering": "0",
+   "tid": "18,4",
+   "distance": 2000,
+   "praemie": 0
   },
   {
    "id": "835103-650853",
@@ -3019,18 +3019,6 @@
    "praemie": 10000
   },
   {
-   "id": "835101-654349",
-   "dato": "2026-05-25",
-   "bane": "Ch",
-   "loeb": 1,
-   "hestId": 654349,
-   "hest": "Lanson",
-   "placering": "2",
-   "tid": "14,4a",
-   "distance": 2000,
-   "praemie": 5000
-  },
-  {
    "id": "835101-657069",
    "dato": "2026-05-25",
    "bane": "Ch",
@@ -3041,6 +3029,18 @@
    "tid": "g8a",
    "distance": 2000,
    "praemie": 0
+  },
+  {
+   "id": "835101-654349",
+   "dato": "2026-05-25",
+   "bane": "Ch",
+   "loeb": 1,
+   "hestId": 654349,
+   "hest": "Lanson",
+   "placering": "2",
+   "tid": "14,4a",
+   "distance": 2000,
+   "praemie": 5000
   },
   {
    "id": "835073-651983",
@@ -3247,18 +3247,6 @@
    "praemie": 15000
   },
   {
-   "id": "834526-652856",
-   "dato": "2026-05-02",
-   "bane": "År",
-   "loeb": 4,
-   "hestId": 652856,
-   "hest": "K O Donna",
-   "placering": "3",
-   "tid": "17,6a",
-   "distance": 2300,
-   "praemie": 3500
-  },
-  {
    "id": "834526-650853",
    "dato": "2026-05-02",
    "bane": "År",
@@ -3269,6 +3257,18 @@
    "tid": "17,6a",
    "distance": 2300,
    "praemie": 5000
+  },
+  {
+   "id": "834526-652856",
+   "dato": "2026-05-02",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 652856,
+   "hest": "K O Donna",
+   "placering": "3",
+   "tid": "17,6a",
+   "distance": 2300,
+   "praemie": 3500
   },
   {
    "id": "834524-651983",
@@ -3643,18 +3643,6 @@
    "praemie": 0
   },
   {
-   "id": "833619-651983",
-   "dato": "2026-03-15",
-   "bane": "Ch",
-   "loeb": 4,
-   "hestId": 651983,
-   "hest": "Kentucky S H",
-   "placering": "d",
-   "tid": "ga",
-   "distance": 2000,
-   "praemie": 0
-  },
-  {
    "id": "833619-657005",
    "dato": "2026-03-15",
    "bane": "Ch",
@@ -3663,6 +3651,18 @@
    "hest": "Warren Buffet (SE)",
    "placering": "0",
    "tid": "15,3a",
+   "distance": 2000,
+   "praemie": 0
+  },
+  {
+   "id": "833619-651983",
+   "dato": "2026-03-15",
+   "bane": "Ch",
+   "loeb": 4,
+   "hestId": 651983,
+   "hest": "Kentucky S H",
+   "placering": "d",
+   "tid": "ga",
    "distance": 2000,
    "praemie": 0
   },
