@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T11:08:41.693Z",
+ "opdateret": "2026-12-28T13:02:20.994Z",
  "traener": {
   "foedt": 1950,
   "hjemmebane": "Charlottenlund Trav",
@@ -562,6 +562,19 @@
    "placeringer": "2-1-1",
    "praemier": 130063,
    "rekord": "19,5m 16,0ak *14,8am"
+  },
+  {
+   "id": 658856,
+   "navn": "Nana Crown",
+   "alder": 2,
+   "koen": "Hoppe",
+   "foedt": "2024-05-22",
+   "far": "Power (SE)",
+   "mor": "Karla Crown (SE)",
+   "starter": 0,
+   "placeringer": "0-0-0",
+   "praemier": 0,
+   "rekord": ""
   },
   {
    "id": 658797,
