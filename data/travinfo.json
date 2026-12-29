@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T13:02:20.994Z",
+ "opdateret": "2026-12-29T12:29:06.538Z",
  "traener": {
   "foedt": 1950,
   "hjemmebane": "Charlottenlund Trav",
@@ -4523,6 +4523,22 @@
    "loeb": 6,
    "hestId": 651251,
    "hest": "Keep The Money",
+   "kusk": "Patrick Larsen"
+  },
+  {
+   "dato": "2027-01-02",
+   "bane": "Ch",
+   "loeb": 1,
+   "hestId": 657131,
+   "hest": "Magic Bird",
+   "kusk": "Patrick Larsen"
+  },
+  {
+   "dato": "2027-01-02",
+   "bane": "Ch",
+   "loeb": 2,
+   "hestId": 656378,
+   "hest": "Madison Tårs",
    "kusk": "Patrick Larsen"
   }
  ]
