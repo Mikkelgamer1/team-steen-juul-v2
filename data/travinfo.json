@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T12:29:06.538Z",
+ "opdateret": "2026-12-30T11:51:39.354Z",
  "traener": {
   "foedt": 1950,
   "hjemmebane": "Charlottenlund Trav",
@@ -103,12 +103,12 @@
  "kusk": [
   {
    "aar": 2026,
-   "starter": 299,
-   "sejre": 49,
-   "toer": 30,
+   "starter": 302,
+   "sejre": 50,
+   "toer": 31,
    "treer": 33,
-   "procent": 16,
-   "praemier": 2079217
+   "procent": 17,
+   "praemier": 2154217
   },
   {
    "aar": 2025,
@@ -181,6 +181,16 @@
   }
  ],
  "kuskStorloeb": [
+  {
+   "id": 838833,
+   "navn": "Best in Class",
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "hest": "Jokes On Me (NO)",
+   "tid": "13,7a",
+   "distance": 2140,
+   "praemie": 50000
+  },
   {
    "id": 838665,
    "navn": "Løb 5",
