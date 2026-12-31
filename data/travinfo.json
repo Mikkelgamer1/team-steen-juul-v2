@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T11:51:39.354Z",
+ "opdateret": "2026-12-31T12:17:46.125Z",
  "traener": {
   "foedt": 1950,
   "hjemmebane": "Charlottenlund Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 254,
-   "sejre": 53,
+   "starter": 256,
+   "sejre": 54,
    "toer": 33,
-   "treer": 27,
+   "treer": 28,
    "procent": 21,
-   "praemier": 2508388
+   "praemier": 2527138
   },
   {
    "aar": 2025,
@@ -103,12 +103,12 @@
  "kusk": [
   {
    "aar": 2026,
-   "starter": 302,
-   "sejre": 50,
+   "starter": 306,
+   "sejre": 51,
    "toer": 31,
-   "treer": 33,
+   "treer": 34,
    "procent": 17,
-   "praemier": 2154217
+   "praemier": 2172967
   },
   {
    "aar": 2025,
@@ -321,9 +321,9 @@
    "foedt": "2022-05-19",
    "far": "Brillantissime (FR)",
    "mor": "Udora Jet (IT)",
-   "starter": 10,
-   "placeringer": "3-2-1",
-   "praemier": 44500,
+   "starter": 11,
+   "placeringer": "3-2-2",
+   "praemier": 48250,
    "rekord": "20,8m *14,2ak 15,5am"
   },
   {
@@ -373,9 +373,9 @@
    "foedt": "2021-04-17",
    "far": "Trixton (US)",
    "mor": "Fashion Brodda (SE)",
-   "starter": 29,
-   "placeringer": "10-6-2",
-   "praemier": 194486,
+   "starter": 30,
+   "placeringer": "11-6-2",
+   "praemier": 209486,
    "rekord": "*14,6m 15,4l *14,3ak 13,6am 16,6al"
   },
   {
@@ -809,6 +809,30 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838839-651251",
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 6,
+   "hestId": 651251,
+   "hest": "Keep The Money",
+   "placering": "1",
+   "tid": "14,3a",
+   "distance": 1800,
+   "praemie": 15000
+  },
+  {
+   "id": "838836-655674",
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 2,
+   "hestId": 655674,
+   "hest": "Charlie Munger (SE)",
+   "placering": "3",
+   "tid": "16,5a",
+   "distance": 1800,
+   "praemie": 3750
+  },
   {
    "id": "838701-656378",
    "dato": "2026-12-20",
@@ -4519,22 +4543,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-30",
-   "bane": "År",
-   "loeb": 2,
-   "hestId": 655674,
-   "hest": "Charlie Munger (SE)",
-   "kusk": "Patrick Larsen"
-  },
-  {
-   "dato": "2026-12-30",
-   "bane": "År",
-   "loeb": 6,
-   "hestId": 651251,
-   "hest": "Keep The Money",
-   "kusk": "Patrick Larsen"
-  },
   {
    "dato": "2027-01-02",
    "bane": "Ch",
