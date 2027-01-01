@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T12:17:46.125Z",
+ "opdateret": "2027-01-01T12:46:46.791Z",
  "traener": {
   "foedt": 1950,
   "hjemmebane": "Charlottenlund Trav",
@@ -7,6 +7,15 @@
   "farver": "Rød/grøn/reklame"
  },
  "traenerStatistik": [
+  {
+   "aar": 2027,
+   "starter": 0,
+   "sejre": 0,
+   "toer": 0,
+   "treer": 0,
+   "procent": 0,
+   "praemier": 0
+  },
   {
    "aar": 2026,
    "starter": 256,
@@ -42,18 +51,18 @@
    "treer": 38,
    "procent": 19,
    "praemier": 3247250
-  },
-  {
-   "aar": 2022,
-   "starter": 427,
-   "sejre": 75,
-   "toer": 53,
-   "treer": 67,
-   "procent": 18,
-   "praemier": 4482103
   }
  ],
  "kuskStatistik": [
+  {
+   "aar": 2027,
+   "starter": 0,
+   "sejre": 0,
+   "toer": 0,
+   "treer": 0,
+   "procent": 0,
+   "praemier": 0
+  },
   {
    "aar": 2026,
    "starter": 73,
@@ -89,18 +98,18 @@
    "treer": 37,
    "procent": 22,
    "praemier": 2796868
-  },
-  {
-   "aar": 2022,
-   "starter": 415,
-   "sejre": 81,
-   "toer": 48,
-   "treer": 63,
-   "procent": 20,
-   "praemier": 3211664
   }
  ],
  "kusk": [
+  {
+   "aar": 2027,
+   "starter": 0,
+   "sejre": 0,
+   "toer": 0,
+   "treer": 0,
+   "procent": 0,
+   "praemier": 0
+  },
   {
    "aar": 2026,
    "starter": 306,
@@ -136,15 +145,6 @@
    "treer": 0,
    "procent": 0,
    "praemier": 8217
-  },
-  {
-   "aar": 2022,
-   "starter": 1,
-   "sejre": 0,
-   "toer": 0,
-   "treer": 0,
-   "procent": 0,
-   "praemier": 4000
   }
  ],
  "kuskFoedt": 2003,
@@ -316,7 +316,7 @@
   {
    "id": 655674,
    "navn": "Charlie Munger (SE)",
-   "alder": 4,
+   "alder": 5,
    "koen": "Vallak",
    "foedt": "2022-05-19",
    "far": "Brillantissime (FR)",
@@ -329,7 +329,7 @@
   {
    "id": 660306,
    "navn": "Dutchess Sun (NO)",
-   "alder": 7,
+   "alder": 8,
    "koen": "Hoppe",
    "foedt": "2019-04-27",
    "far": "Maharajah (SE)",
@@ -342,7 +342,7 @@
   {
    "id": 643267,
    "navn": "Frodo Cash",
-   "alder": 9,
+   "alder": 10,
    "koen": "Vallak",
    "foedt": "2017-05-09",
    "far": "Zola Boko (SE)",
@@ -355,7 +355,7 @@
   {
    "id": 649707,
    "navn": "Ikarus",
-   "alder": 6,
+   "alder": 7,
    "koen": "Hingst",
    "foedt": "2020-05-23",
    "far": "Andover Hall (US)",
@@ -368,7 +368,7 @@
   {
    "id": 651251,
    "navn": "Keep The Money",
-   "alder": 5,
+   "alder": 6,
    "koen": "Vallak",
    "foedt": "2021-04-17",
    "far": "Trixton (US)",
@@ -381,7 +381,7 @@
   {
    "id": 650853,
    "navn": "King Darling",
-   "alder": 5,
+   "alder": 6,
    "koen": "Hingst",
    "foedt": "2021-03-27",
    "far": "Follow You F (FR)",
@@ -394,7 +394,7 @@
   {
    "id": 654349,
    "navn": "Lanson",
-   "alder": 4,
+   "alder": 5,
    "koen": "Vallak",
    "foedt": "2022-04-30",
    "far": "Googoo Gaagaa (US)",
@@ -407,7 +407,7 @@
   {
    "id": 654582,
    "navn": "Lemmy",
-   "alder": 4,
+   "alder": 5,
    "koen": "Hingst",
    "foedt": "2022-05-16",
    "far": "Traders (IT)",
@@ -420,7 +420,7 @@
   {
    "id": 653150,
    "navn": "Lets go Ostedantik",
-   "alder": 4,
+   "alder": 5,
    "koen": "Hoppe",
    "foedt": "2022-04-04",
    "far": "Credit Winner (US)",
@@ -433,7 +433,7 @@
   {
    "id": 653593,
    "navn": "Limerick Downs",
-   "alder": 4,
+   "alder": 5,
    "koen": "Hingst",
    "foedt": "2022-04-17",
    "far": "Panne De Moteur (SE)",
@@ -446,7 +446,7 @@
   {
    "id": 656378,
    "navn": "Madison Tårs",
-   "alder": 3,
+   "alder": 4,
    "koen": "Vallak",
    "foedt": "2023-05-02",
    "far": "Calgary Games (SE)",
@@ -459,7 +459,7 @@
   {
    "id": 657131,
    "navn": "Magic Bird",
-   "alder": 3,
+   "alder": 4,
    "koen": "Vallak",
    "foedt": "2023-03-05",
    "far": "Bird Parker (FR)",
@@ -472,7 +472,7 @@
   {
    "id": 656672,
    "navn": "Manifeellikeawoman",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hoppe",
    "foedt": "2023-04-03",
    "far": "Calgary Games (SE)",
@@ -485,7 +485,7 @@
   {
    "id": 656574,
    "navn": "Mason",
-   "alder": 3,
+   "alder": 4,
    "koen": "Vallak",
    "foedt": "2023-04-13",
    "far": "Mosaique Face (SE)",
@@ -498,7 +498,7 @@
   {
    "id": 657011,
    "navn": "Max Flax",
-   "alder": 3,
+   "alder": 4,
    "koen": "Vallak",
    "foedt": "2023-05-09",
    "far": "Fabulous Wood (FR)",
@@ -511,7 +511,7 @@
   {
    "id": 655733,
    "navn": "Merci Beaucoup",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hoppe",
    "foedt": "2023-02-27",
    "far": "Calgary Games (SE)",
@@ -524,7 +524,7 @@
   {
    "id": 656819,
    "navn": "Mindy",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hoppe",
    "foedt": "2023-04-21",
    "far": "Nad Al Sheba (IT)",
@@ -537,7 +537,7 @@
   {
    "id": 656721,
    "navn": "Monkey Osted Antik",
-   "alder": 3,
+   "alder": 4,
    "koen": "Vallak",
    "foedt": "2023-04-27",
    "far": "International Moni (US)",
@@ -550,7 +550,7 @@
   {
    "id": 656701,
    "navn": "Monterey Market",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hoppe",
    "foedt": "2023-06-10",
    "far": "Googoo Gaagaa (US)",
@@ -563,7 +563,7 @@
   {
    "id": 658940,
    "navn": "Nabucco",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hingst",
    "foedt": "2024-04-03",
    "far": "Bird Parker (FR)",
@@ -576,7 +576,7 @@
   {
    "id": 658856,
    "navn": "Nana Crown",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hoppe",
    "foedt": "2024-05-22",
    "far": "Power (SE)",
@@ -589,7 +589,7 @@
   {
    "id": 658797,
    "navn": "Naomi Sotto",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hoppe",
    "foedt": "2024-03-30",
    "far": "Boccador De Simm (FR)",
@@ -602,7 +602,7 @@
   {
    "id": 659009,
    "navn": "Navigator",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hingst",
    "foedt": "2024-04-01",
    "far": "Don Fanucci Zet (SE)",
@@ -615,7 +615,7 @@
   {
    "id": 658796,
    "navn": "Nea Sensei",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hoppe",
    "foedt": "2024-03-26",
    "far": "Readly Express (SE)",
@@ -628,7 +628,7 @@
   {
    "id": 658854,
    "navn": "Nelson Tårs",
-   "alder": 2,
+   "alder": 3,
    "koen": "Vallak",
    "foedt": "2024-05-20",
    "far": "Classichap (US)",
@@ -641,7 +641,7 @@
   {
    "id": 659013,
    "navn": "New Watch",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hoppe",
    "foedt": "2024-06-12",
    "far": "Readly Express (SE)",
@@ -654,7 +654,7 @@
   {
    "id": 658762,
    "navn": "Nexus",
-   "alder": 2,
+   "alder": 3,
    "koen": "Vallak",
    "foedt": "2024-04-12",
    "far": "Just A Gigolo (FR)",
@@ -667,7 +667,7 @@
   {
    "id": 659246,
    "navn": "Niarkos Flax",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hingst",
    "foedt": "2024-03-08",
    "far": "Ecurie D",
@@ -680,7 +680,7 @@
   {
    "id": 658839,
    "navn": "Nice Line",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hingst",
    "foedt": "2024-05-10",
    "far": "Nuncio (US)",
@@ -693,7 +693,7 @@
   {
    "id": 658123,
    "navn": "Nike High",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hingst",
    "foedt": "2024-04-23",
    "far": "Wishing Stone (US)",
@@ -706,7 +706,7 @@
   {
    "id": 658366,
    "navn": "Nikoline Tinghøj",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hoppe",
    "foedt": "2024-05-25",
    "far": "Donato Hanover (US)",
@@ -719,7 +719,7 @@
   {
    "id": 659159,
    "navn": "Nitouche",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hoppe",
    "foedt": "2024-05-09",
    "far": "Calgary Games (SE)",
@@ -732,7 +732,7 @@
   {
    "id": 660245,
    "navn": "Odyssey",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hoppe",
    "foedt": "2025-04-25",
    "far": "Calgary Games (SE)",
@@ -745,7 +745,7 @@
   {
    "id": 660417,
    "navn": "Otis Redding",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hingst",
    "foedt": "2025-06-04",
    "far": "Googoo Gaagaa (US)",
@@ -758,7 +758,7 @@
   {
    "id": 660875,
    "navn": "Ottey Hancock",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hoppe",
    "foedt": "2025-05-16",
    "far": "Ambassador Hanover (US)",
@@ -771,7 +771,7 @@
   {
    "id": 662250,
    "navn": "Readyornot (SE)",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hoppe",
    "foedt": "2025-05-18",
    "far": "Maharajah (SE)",
@@ -784,7 +784,7 @@
   {
    "id": 661747,
    "navn": "Renewable (SE)",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hingst",
    "foedt": "2025-06-23",
    "far": "Calgary Games (SE)",
@@ -797,7 +797,7 @@
   {
    "id": 660443,
    "navn": "Staro Wizard (SE)",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hingst",
    "foedt": "2024-05-19",
    "far": "Calgary Games (SE)",
